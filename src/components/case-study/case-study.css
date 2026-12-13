@@ -238,3 +238,46 @@ html:has(.case-layout) { scroll-behavior: smooth; }
   .agentic-showcase, .agentic-showcase:nth-child(even) { grid-template-columns: 1fr; gap: 16px; }
   .agentic-showcase:nth-child(even) .case-media { order: 0; }
 }
+
+@media (prefers-color-scheme: dark) {
+  .case-layout { color: var(--copy); }
+  .case-layout :is(h1, h2, h3, strong, .case-lead, .case-metadata dt, .case-highlights dd, .case-question) {
+    color: var(--ink);
+  }
+  .case-contents nav > p, .case-index, .case-detail h3 > span { color: var(--muted); }
+  .case-highlights > div, .case-callout, .case-theme, .case-detail {
+    background: var(--surface);
+    border-color: var(--edge);
+  }
+  .case-contents { border-color: var(--edge); }
+  .case-contents a:hover, .case-contents a[aria-current] {
+    background: #303034;
+    color: var(--ink);
+  }
+
+  .case-back, .case-back-to-top, .lightbox-close {
+    background: var(--glass);
+    border-color: #85858c;
+    color: var(--ink);
+    box-shadow: var(--glass-shadow);
+  }
+  .case-back:hover, .case-back-to-top:hover, .lightbox-close:hover {
+    background: #505057;
+    box-shadow: var(--glass-shadow);
+  }
+  .case-media, .case-video { box-shadow: 0 0 0 1px var(--edge), 0 4px 14px rgb(0 0 0 / 24%); }
+  /* Transparent mockups were designed on white artboards. */
+  .case-image-trigger, .lightbox-image { background: white; }
+  .case-overview .case-image-trigger { background: var(--canvas); }
+  .image-lightbox::backdrop { background: rgb(8 8 10 / 85%); }
+  .case-image-trigger:focus-visible, .lightbox-zoom:focus-visible {
+    outline: 3px solid #17171b;
+    outline-offset: -5px;
+  }
+  .case-media:has(.case-image-trigger:focus-visible), .lightbox-viewport:has(.lightbox-zoom:focus-visible),
+  .lightbox-close:focus-visible, .case-back-to-top:focus-visible {
+    outline: 2px solid white;
+    outline-offset: 1px;
+    box-shadow: 0 0 0 5px #17171b;
+  }
+}
