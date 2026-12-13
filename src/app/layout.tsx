@@ -14,7 +14,7 @@ const inter = localFont({
 
 export const metadata: Metadata = {
   title: { default: "Aethar Marhon", template: "%s | Aethar Marhon" },
-  description: "A personal UX/UI design portfolio. Case studies coming soon.",
+  description: "Explore Aethar Marhon’s UX/UI design portfolio, featuring personalized dashboards and AI-assisted workflows.",
 };
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return <html lang="en" className={inter.variable}><body className="flex min-h-dvh flex-col font-sans antialiased">
