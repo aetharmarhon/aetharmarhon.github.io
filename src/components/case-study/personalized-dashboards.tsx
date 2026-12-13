@@ -19,7 +19,7 @@ export function PersonalizedDashboards() {
       lead="Making complex data easier to explore, understand, and personalize."
       intro={
         <>
-          <p>During my co-op at WSIB, I worked alongside another designer and three developers to design a personalized dashboard experience for Meredith Data, an internal AI-powered analytics tool.</p>
+          <p>During my co-op at WSIB, I worked with another designer and three developers to design personalized dashboards for an internal AI-powered analytics tool.</p>
           <p>The goal was to give users a simpler way to keep track of important information, organize insights around their needs, and explore their data without having to start from scratch every time.</p>
         </>
       }
@@ -37,7 +37,7 @@ export function PersonalizedDashboards() {
       <section id="the-challenge" className="case-section" aria-labelledby="challenge-title">
         <h2 id="challenge-title">The Challenge</h2>
         <h3>Making data more accessible.</h3>
-        <p>Meredith Data is an internal analytics platform that lets users explore organizational data by asking questions in natural language.</p>
+        <p>Employees could explore organizational data by asking questions in plain language.</p>
         <p>While this made retrieving information more accessible, users still needed an easier way to revisit their results, keep track of important metrics, and organize information around their day-to-day work.</p>
         <p>We saw an opportunity to take the experience beyond individual questions and answers by introducing a personalized dashboard.</p>
         <div className="case-callout case-question"><CircleHelp aria-hidden="true" size={24} /><p>How might we help users turn their data queries into an organized, customizable dashboard that supports their daily workflows?</p></div>
@@ -46,7 +46,7 @@ export function PersonalizedDashboards() {
 
       <section id="understanding-our-users" className="case-section" aria-labelledby="users-title">
         <h2 id="users-title">Understanding Our Users</h2>
-        <p>Before diving into designs, we conducted user interviews to better understand how people were using Meredith Data, where they were running into challenges, and what they wanted out of a personalized dashboard.</p>
+        <p>We interviewed users about how they used the tool in their day-to-day work, where they ran into problems, and what they wanted from a personalized dashboard.</p>
         <h3>Making sense of the feedback.</h3>
         <p>To help synthesize our findings, I experimented with Microsoft Copilot and Figma’s AI agent to support our affinity mapping process.</p>
         <p>We organized interview feedback into themes, including use cases, suggestions, pain points, and priorities, and used these groupings to identify areas worth exploring further.</p>
@@ -57,7 +57,7 @@ export function PersonalizedDashboards() {
 
       <section id="early-explorations" className="case-section" aria-labelledby="explorations-title">
         <h2 id="explorations-title">Early Explorations</h2>
-        <p>With our research findings in mind, we started brainstorming how a personalized dashboard could fit into the existing Meredith Data experience.</p>
+        <p>Drawing on what we learned in the interviews, we explored how a personalized dashboard could fit into the way people already used the tool.</p>
         <p>I experimented with <strong>Figma Make</strong> to quickly generate some early concepts and explore different ways to structure the dashboard. It was a useful starting point for testing ideas without spending too much time building out individual screens.</p>
         <p>From there, we moved into low-fidelity wireframes, exploring different layouts, widget sizes, and ways users could interact with their dashboards.</p>
         <p>The goal at this stage wasn’t to get everything perfect, but to see what worked, what didn’t, and which ideas were worth developing further.</p>
