@@ -8,6 +8,19 @@ export type FeaturedProject = {
   image: { src: string; alt: string; width: number; height: number; unoptimized?: boolean; cropScale?: number };
 };
 
+export const agenticProject = {
+  slug: "agentic-workflows",
+  title: "Agentic Workflows",
+  summary: "Designed AI-assisted workflows at WSIB that let people review, correct, and undo automated decisions.",
+  image: {
+    src: "/images/ThumbnailAgentic.png",
+    alt: "Inventory management queue showing review status, filters, and actions for individual products.",
+    width: 4326,
+    height: 3169,
+    unoptimized: true,
+  },
+} satisfies FeaturedProject;
+
 export const featuredProjects: FeaturedProject[] = [
   {
     slug: "personalized-dashboards",
@@ -22,6 +35,7 @@ export const featuredProjects: FeaturedProject[] = [
       cropScale: 1.05,
     },
   },
+  { ...agenticProject, image: { ...agenticProject.image, cropScale: 1.05 } },
   {
     slug: "quest-reimagined",
     comingSoon: true,

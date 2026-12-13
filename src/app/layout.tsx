@@ -8,6 +8,7 @@ const inter = localFont({
     { path: "../../public/fonts/inter-semibold.ttf", weight: "600", style: "normal" },
   ],
   variable: "--font-inter",
+  preload: false,
   display: "swap",
 });
 

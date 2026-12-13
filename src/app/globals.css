@@ -1,15 +1,18 @@
 @import "tailwindcss";
 
 @theme inline {
-  --font-sans: var(--font-inter), Arial, Helvetica, sans-serif;
+  --tracking-tight: calc(-0.025em + var(--tracking-adjustment));
+  --font-sans: "SF Pro Display", -apple-system, BlinkMacSystemFont, var(--font-inter), Arial, Helvetica, sans-serif;
 }
 
 :root {
+  --tracking-adjustment: 0.4px;
   --ink: #30302f;
   --muted: #737372;
 }
 
 body {
+  letter-spacing: var(--tracking-adjustment);
   background: white;
   color: var(--ink);
 }
@@ -44,7 +47,7 @@ body {
   backdrop-filter: blur(18px) saturate(160%);
   box-shadow: inset 0 1px 1px #fff, inset 0 -1px 2px rgb(255 255 255 / 80%), 0 1px 8px rgb(0 0 0 / 2%);
   font-size: 14px;
-  letter-spacing: -0.045em;
+  letter-spacing: calc(-0.045em + var(--tracking-adjustment));
 }
 
 .pill-nav a,
@@ -128,7 +131,7 @@ body {
   margin: 0 0 0 -0.027em;
   font-size: clamp(44px, min(19.8cqw, calc(21vw - 62px)), 285px);
   font-weight: 600;
-  letter-spacing: -0.082em;
+  letter-spacing: calc(-0.082em + var(--tracking-adjustment));
   line-height: 0.82;
   white-space: nowrap;
 }
@@ -137,7 +140,7 @@ body {
   margin-top: 10px;
   font-size: clamp(18px, 2.36vw, 40px);
   line-height: 1.2;
-  letter-spacing: -0.065em;
+  letter-spacing: calc(-0.065em + var(--tracking-adjustment));
   color: var(--muted);
   white-space: normal;
 }
@@ -181,7 +184,7 @@ body {
   color: #30302f;
   font-size: 16px;
   line-height: 1.2;
-  letter-spacing: -0.065em;
+  letter-spacing: calc(-0.065em + var(--tracking-adjustment));
   pointer-events: none;
   opacity: 0;
   transition: opacity 150ms ease;
@@ -208,7 +211,7 @@ body {
   .home-shell { width: calc(100% - 40px); }
   .home-hero { margin-top: 64px; }
   .hero-copy p { margin-top: 16px; }
-  .hero-copy p { max-width: 32ch; line-height: 1.35; letter-spacing: -0.045em; }
+  .hero-copy p { max-width: 32ch; line-height: 1.35; letter-spacing: calc(-0.045em + var(--tracking-adjustment)); }
 }
 
 @media (max-width: 1024px) {
@@ -262,7 +265,7 @@ body {
   margin-top: 18px;
   font-size: 14px;
   line-height: 1.3;
-  letter-spacing: -0.045em;
+  letter-spacing: calc(-0.045em + var(--tracking-adjustment));
 }
 
 .project-card-title {
@@ -274,7 +277,7 @@ body {
   font-size: 20px;
   font-weight: 600;
   line-height: 1.2;
-  letter-spacing: -0.055em;
+  letter-spacing: calc(-0.055em + var(--tracking-adjustment));
 }
 
 .project-card-touch-arrow { display: none; flex-shrink: 0; }
@@ -295,7 +298,7 @@ body {
   color: var(--ink);
   font-size: 14px;
   line-height: 1.2;
-  letter-spacing: -0.04em;
+  letter-spacing: calc(-0.04em + var(--tracking-adjustment));
   white-space: nowrap;
   pointer-events: none;
   opacity: 0;

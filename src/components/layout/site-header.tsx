@@ -7,7 +7,7 @@ import { ArrowUpRight } from "lucide-react";
 export function SiteHeader() {
   const pathname = usePathname().replace(/\/$/, "") || "/";
 
-  if (pathname === "/work/personalized-dashboards") return null;
+  if (pathname === "/work/personalized-dashboards" || pathname === "/work/agentic-workflows") return null;
 
   return (
     <header className="site-header">
