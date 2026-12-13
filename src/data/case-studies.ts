@@ -37,6 +37,22 @@ export const featuredProjects: FeaturedProject[] = [
   },
   { ...agenticProject, image: { ...agenticProject.image, cropScale: 1.05 } },
   {
+    slug: "ai-hub",
+    comingSoon: true,
+    hoverLabel: "Coming soon!",
+    hideHoverArrow: true,
+    title: "AI Hub",
+    summary: "Designed a central hub where WSIB employees can discover AI tools, save their favorites, and learn how to use them.",
+    image: {
+      src: "/images/ThumbnailAIHub.png",
+      alt: "WSIB AI portal showing a chat prompt, suggested tasks, and a guide to using the assistant.",
+      width: 4130,
+      height: 3026,
+      unoptimized: true,
+      cropScale: 1.05,
+    },
+  },
+  {
     slug: "quest-reimagined",
     comingSoon: true,
     hoverLabel: "Coming soon!",
