@@ -50,8 +50,6 @@ export const dashboardImages = {
     width: 6708, height: 4712, unoptimized: true,
     alt: "Second high-fidelity dashboard with refined widget layouts, refresh controls, and chart styling.",
   },
-  pinning: { src: `${imageRoot}/pinning-flow.webp`, control: { right: 4, bottom: 6.1, size: 5.2 }, width: 1552, height: 1024, alt: "Meredith Data interface with a natural-language query ready to submit and navigation for saved insights." },
-  final: { src: `${imageRoot}/final-experience.webp`, control: { right: 3.6, bottom: 5.4, size: 5 }, width: 1623, height: 1073, alt: "Final Meredith Data experience bringing natural-language queries, saved insights, and dashboards together." },
 };
 
 export const dashboardDetails = [

@@ -7,15 +7,11 @@ import { useEffect, useId, useRef, useState, type MouseEvent, type PointerEvent 
 export type CaseStudyImage = {
   src: string; alt: string; width: number; height: number;
   unoptimized?: boolean;
-  // Screenshot assets already contain a visible icon; these bounds add only its clickable area.
-  control?: { right: number; bottom: number; size: number };
 };
 
 type Props = { image: CaseStudyImage; label: string; priority?: boolean };
 
 export function ExpandableImage({ image, label, priority = false }: Props) {
-  const { control, ...imageProps } = image;
-  const controlStyle = control ? { right: `${control.right}%`, bottom: `${control.bottom}%`, width: `${control.size}%` } : undefined;
   const dialog = useRef<HTMLDialogElement>(null);
   const trigger = useRef<HTMLButtonElement>(null);
   const viewport = useRef<HTMLDivElement>(null);
@@ -128,9 +124,9 @@ export function ExpandableImage({ image, label, priority = false }: Props) {
     <>
       <div className="case-media">
         <button ref={trigger} type="button" className="case-image-trigger" onClick={expand} aria-label={`Expand ${label}`} aria-haspopup="dialog">
-          <Image {...imageProps} alt={image.alt} sizes="(max-width: 800px) calc(100vw - 40px), (max-width: 1440px) 70vw, 960px" quality={90} preload={priority} draggable={false} />
-          <span className="case-expand" data-embedded-icon={control ? "true" : undefined} style={controlStyle} aria-hidden="true">
-            {!control && <Maximize2 size={22} strokeWidth={1.5} />}
+          <Image {...image} alt={image.alt} sizes="(max-width: 800px) calc(100vw - 40px), (max-width: 1440px) 70vw, 960px" quality={90} preload={priority} draggable={false} />
+          <span className="case-expand" aria-hidden="true">
+            <Maximize2 size={18} strokeWidth={1.5} />
           </span>
         </button>
       </div>
@@ -162,7 +158,7 @@ export function ExpandableImage({ image, label, priority = false }: Props) {
                 onPointerUp={finishPan}
                 onPointerCancel={finishPan}
               >
-                <Image {...imageProps} alt={image.alt} className="lightbox-image" sizes="100vw" quality={90} loading="eager" draggable={false} />
+                <Image {...image} alt={image.alt} className="lightbox-image" sizes="100vw" quality={90} loading="eager" draggable={false} />
               </button>
             )}
           </div>
