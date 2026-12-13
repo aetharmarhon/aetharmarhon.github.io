@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "/",
-    title: "Aethar Marhon | UX/UI Design Portfolio",
+    title: "aethar marhon's portfolio",
     images: [preview],
     videos: [{
       url: new URL("/videos/portfolio-preview.mp4", site),
